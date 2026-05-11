@@ -1,0 +1,2 @@
+{% load static %}
+<!doctype html><html><head><title>Login • TKD Judge-Pro</title><link rel="stylesheet" href="{% static 'judgepro/css/app.css' %}"></head><body class="login-bg"><div class="login-card"><div class="logo big">🥋</div><h1>TKD Judge-Pro</h1><p>Private training ecosystem. Authorized judges and coaches only.</p><form method="post">{% csrf_token %}{{ form.as_p }}<button class="btn primary" type="submit">Enter Dojang</button></form></div></body></html>
